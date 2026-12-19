@@ -1,16 +1,62 @@
-## Hi there 👋
 
-<!--
-**d-chaitanya-sai/d-chaitanya-sai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# D. Chaitanya Sai
 
-Here are some ideas to get you started:
+**Developer. Builder. Curious by default.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://chaitanyasaaai.is-a.dev) · [Email](mailto:chaitanyadandu123@gmail.com)
+
+---
+
+## `~/` whoami
+
+```bash
+$ cat about.txt
+```
+
+I'm a developer who enjoys building software and understanding the engineering behind it.
+
+I'm particularly interested in system design, intelligent automation, developer tools, and software architecture.
+
+- Building software that solves real-world problems.
+- Exploring scalable systems and emerging technologies.
+- Interested in open-source development.
+- Occasionally overengineering things that probably didn't need engineering in the first place.
+
+## `~/` toolbox
+
+**Languages**  
+C++ · Python · JavaScript · TypeScript
+
+**Development**  
+React · Next.js · Node.js · REST APIs
+
+**Databases & Infrastructure**  
+PostgreSQL · MongoDB · Firebase · Google Cloud · Vercel
+
+**Developer Tools**  
+Git · GitHub · Docker · Linux
+
+## `~/` currently_exploring
+
+- System Design & Distributed Systems
+- Backend Engineering
+- AI Agents & MCP
+- Intelligent Automation
+- Data Structures & Algorithms
+
+## `~/` philosophy
+
+I prefer understanding how things work over simply knowing how to use them.
+
+Simple interfaces. Thoughtful architecture. Meaningful software.
+
+## `~/` connect
+
+[Portfolio](https://chaitanyasaaai.is-a.dev) · [Email](mailto:chaitanyadandu123@gmail.com)
+
+---
+
+```bash
+$ status
+Building. Breaking. Debugging. Repeat.
+```
