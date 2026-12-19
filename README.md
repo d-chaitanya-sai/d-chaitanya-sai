@@ -1,9 +1,17 @@
 
+<div align="center">
+
 # D. Chaitanya Sai
 
-**Developer. Builder. Curious by default.**
+**Building software. Understanding systems. Breaking assumptions.**
 
-[Portfolio](https://chaitanyasaaai.is-a.dev) · [Email](mailto:chaitanyadandu123@gmail.com)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://chaitanyasaaai.is-a.dev)
+[![Email](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chaitanyadandu123@gmail.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/d-chaitanya-sai)
+
+![Profile Views](https://komarev.com/ghpvc/?username=d-chaitanya-sai&color=grey&style=flat-square&label=profile+views)
+
+</div>
 
 ---
 
@@ -13,50 +21,64 @@
 $ cat about.txt
 ```
 
-I'm a developer who enjoys building software and understanding the engineering behind it.
+Hey, I'm **Chaitanya Sai** — a developer curious about how software works beyond the interface.
 
-I'm particularly interested in system design, intelligent automation, developer tools, and software architecture.
-
-- Building software that solves real-world problems.
-- Exploring scalable systems and emerging technologies.
-- Interested in open-source development.
-- Occasionally overengineering things that probably didn't need engineering in the first place.
-
-## `~/` toolbox
-
-**Languages**  
-C++ · Python · JavaScript · TypeScript
-
-**Development**  
-React · Next.js · Node.js · REST APIs
-
-**Databases & Infrastructure**  
-PostgreSQL · MongoDB · Firebase · Google Cloud · Vercel
-
-**Developer Tools**  
-Git · GitHub · Docker · Linux
-
-## `~/` currently_exploring
-
-- System Design & Distributed Systems
-- Backend Engineering
-- AI Agents & MCP
-- Intelligent Automation
-- Data Structures & Algorithms
-
-## `~/` philosophy
-
-I prefer understanding how things work over simply knowing how to use them.
-
-Simple interfaces. Thoughtful architecture. Meaningful software.
-
-## `~/` connect
-
-[Portfolio](https://chaitanyasaaai.is-a.dev) · [Email](mailto:chaitanyadandu123@gmail.com)
+- Building **AI agents, automation systems and developer tools.**
+- Exploring **system design, distributed systems and software architecture.**
+- Interested in **open source and emerging technologies.**
+- Portfolio: **[chaitanyasaaai.is-a.dev](https://chaitanyasaaai.is-a.dev)**
+- Fun fact: My side projects tend to develop side projects.
 
 ---
 
-```bash
-$ status
-Building. Breaking. Debugging. Repeat.
+<div align="center">
+
+## `~/` toolbox
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=cpp,python,js,ts" />
+
+**Frameworks & Runtime**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express" />
+
+**Databases & Infrastructure**
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,firebase,gcp,vercel" />
+
+**Developer Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode" />
+
+</div>
+
+---
+
+## `~/` currently_exploring
+
+```yaml
+interests:
+  - System Design
+  - Distributed Systems
+  - AI Agents & MCP
+  - Backend Architecture
+  - Intelligent Automation
+
+status: Building something.
 ```
+
+---
+
+<div align="center">
+
+## `~/` activity
+
+<img src="https://github-readme-stats.vercel.app/api?username=d-chaitanya-sai&show_icons=true&theme=transparent&hide_border=true" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=d-chaitanya-sai&layout=compact&theme=transparent&hide_border=true" width="40%" />
+
+---
+
+<sub>Works on my machine. Probably.</sub>
+
+</div>
